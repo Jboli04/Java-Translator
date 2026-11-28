@@ -29,10 +29,11 @@ How It Works
    Build contextual API request
               │
               ▼
-                
-      DeepL REST API  ──►  JSON response
+              
+ DeepL REST API  ──►  JSON response
               │
               ▼
+              
    Parse JSON → translated text
               │
               ▼
