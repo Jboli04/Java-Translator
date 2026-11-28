@@ -1,5 +1,7 @@
 Java Translator
+
 Type it. Drop in a file. Get it back in another language.
+
 Stack: Java · Swing · DeepL REST API · JSON · File I/O · UML
 
 Overview:
@@ -15,6 +17,7 @@ REST integration: builds contextual API requests and parses the JSON responses
 Reusable translation workflow: one pipeline serves both modes
 
 How It Works
+
  Input (typed text  OR  external file)
               │
               ▼
