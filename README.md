@@ -21,18 +21,22 @@ How It Works
  Input (typed text  OR  external file)
               │
               ▼
+              
    Retrieve content (File I/O)
               │
               ▼
+              
    Build contextual API request
               │
               ▼
+                
       DeepL REST API  ──►  JSON response
               │
               ▼
    Parse JSON → translated text
               │
               ▼
+              
    Display in UI  /  Write output file
    
 Design:
