@@ -61,6 +61,3 @@ Consuming a third-party REST API from Java
 Parsing and working with JSON responses
 Building a desktop UI with Swing
 Turning a UML design into working code
-Author
-
-Jonathan Bolivar · Web Programmer & Software Engineer
